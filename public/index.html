@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1N Guild Glory</title>
+  <meta name="description" content="1N Guild: glory leaderboard, rules and how to join.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23f5b931'/><text x='16' y='22' font-size='15' font-family='sans-serif' font-weight='bold' text-anchor='middle'>1N</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap">
+    <a class="logo" href="#"><b>1N</b> Guild Glory</a>
+    <nav><a href="#leaderboard">Leaderboard</a><a href="#rules">Rules</a><a href="#join">Join</a></nav>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <p id="sample" class="notice" hidden>Preview: member names, scores and rules are samples.</p>
+      <h1><span id="name">1N Guild</span></h1>
+      <p id="tagline" class="tagline"></p>
+      <a class="button" href="#join">Join the guild</a>
+      <dl class="stats">
+        <div><dt>Total glory</dt><dd id="total">0</dd></div>
+        <div><dt>Members</dt><dd id="count">0</dd></div>
+        <div><dt>Average glory</dt><dd id="average">0</dd></div>
+      </dl>
+    </section>
+
+    <section id="leaderboard" class="wrap">
+      <h2>Glory leaderboard</h2>
+      <input id="search" type="search" placeholder="Search a player" aria-label="Search a player">
+      <table>
+        <thead><tr><th>Rank</th><th>Player</th><th>Glory</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p id="empty" hidden>No player matches that name.</p>
+    </section>
+
+    <section id="rules" class="wrap">
+      <h2>Guild rules</h2>
+      <ol id="ruleList"></ol>
+    </section>
+
+    <section id="join" class="wrap card">
+      <h2>Join us</h2>
+      <p>Guild ID: <strong id="guildId"></strong> <button id="copy" type="button" hidden>Copy</button></p>
+      <p>Region: <strong id="region"></strong></p>
+      <a id="joinLink" class="button" target="_blank" rel="noopener" hidden>Message us to join</a>
+    </section>
+  </main>
+  <footer class="wrap">1N Guild Glory</footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
